@@ -1,0 +1,27 @@
+{
+  "name": "zero-secret-tenant-pod-gateway-wallet-broker",
+  "version": "1.0.0",
+  "description": "Defensive-publication reference implementation: Trust-boundary inversion for metered AI compute: a triple-bound pod token, server-coerced model/route selection, and same-transaction exactly-once wallet debit that bound a fully compromised tenant pod to spending only its own prepaid balance down to a",
+  "license": "AGPL-3.0-or-later",
+  "private": false,
+  "type": "module",
+  "author": "Gustavo Assuncao, PhD (Gus IT LLC)",
+  "homepage": "https://github.com/gusitllc/zero-secret-tenant-pod-gateway-wallet-broker",
+  "keywords": [
+    "trust-boundary inversion",
+    "metered AI compute",
+    "multi-tenant isolation",
+    "HMAC pod token",
+    "exactly-once billing",
+    "fail-closed wallet",
+    "server-coerced model selection",
+    "NetworkPolicy egress lock"
+  ],
+  "scripts": {
+    "start": "node src/example.js",
+    "test": "node src/example.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

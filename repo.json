@@ -1,0 +1,14 @@
+{
+  "name": "zero-secret-tenant-pod-gateway-wallet-broker",
+  "description": "Trust-boundary inversion for metered AI compute: a triple-bound pod token, server-coerced model/route selection, and same-transaction exactly-once wallet debit that bound a fully compromised tenant pod to spending only its own prepaid balance down to",
+  "topics": [
+    "defensive-publication",
+    "prior-art",
+    "multi-tenant",
+    "llm-billing",
+    "zero-trust",
+    "kubernetes"
+  ],
+  "visibility": "public",
+  "homepage": ""
+}

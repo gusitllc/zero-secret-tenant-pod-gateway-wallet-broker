@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you reference this defensive publication, please cite it as below."
+title: "Zero-Secret Tenant Pod with Gateway Wallet-Broker"
+abstract: >-
+  This defensive publication discloses a mechanism for safely metering third-party AI (LLM) compute in a multi-tenant SaaS substrate where each tenant runs an isolated compute pod. The pod holds no provider API key, no datastore credential, and no ability to mutate its own wallet balance; a NetworkPolicy default-denies ingress and restricts egress to DNS plus public TLS with all RFC1918/link-local ranges denied, so the provider endpoint and the billing database are structurally unreachable from the pod. The pod's sole credential is an HMAC bearer token bound to exactly one seat, verified constant-time against three independent bindings, with a fleet version kill-switch and a pod key distinct from the session key. A gateway broker coerces the model into a per-seat allow-set, maps the server-chosen model to a fail-closed route, applies a worst-case pre-debit guard, and debits exactly once in the same transaction as the usage row, failing closed at zero. Published to establish dated public prior art. Published 2026-07-03 to establish dated public prior art.
+type: report
+authors:
+  - family-names: "Assuncao"
+    given-names: "Gustavo"
+    affiliation: "Gus IT LLC (Florida, USA)"
+version: "1.0"
+date-released: "2026-07-03"
+license: AGPL-3.0-or-later
+keywords:
+  - trust-boundary inversion
+  - metered AI compute
+  - multi-tenant isolation
+  - HMAC pod token
+  - exactly-once billing
+  - fail-closed wallet
+  - server-coerced model selection
+  - NetworkPolicy egress lock
+repository-code: "https://github.com/gusitllc/zero-secret-tenant-pod-gateway-wallet-broker"
